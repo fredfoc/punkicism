@@ -1,4 +1,38 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://punkicism.web.app/'
 locale = 'fr-FR'
 title = 'Punkicism'
 theme = 'shibui'
+removePathAccents = true
+comments = true
+[params]
+  [params.author]
+    name = "Fred Empisse"
+    email = "your.email@example.com"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 3
+  [[menu.main]]
+    name = "Archives"
+    url = "/archive/"
+    weight = 4
+    
+[frontmatter]
+  date = ['date', 'publishDate', 'lastmod']
+  expiryDate = ['expiryDate']
+  lastmod = [':git', 'lastmod', 'date', 'publishDate']
+  publishDate = ['publishDate', 'date']
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
