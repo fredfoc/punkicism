@@ -18,6 +18,6 @@ title = '''Pensées pour l'hiver.'''
 
 "Joue du violoncelle en chantant pendant que les gens passent sur le ponton. Ça les surprend toujours et ça fait marrer les cormorans."
 
-"Allume le poêle à bois, pose la bouilloire dessus, attend qu'elle siffle en lisant, fais-toi un thé, lis, oublie ton thé, mets du bois, bouilloire, livre, thé, bouilloire, livre, thé, bouil..."
+"Allume le poêle à bois, pose la bouilloire dessus, attend qu'elle siffle en lisant, fais-toi un thé, lis, oublie ton thé, mets du bois, bouilloire, livre, thé, bois, bouilloire, livre, thé, bois, livre, thé, livre, thé, thé, té, t,."
 
 "Écoute l'oiseau qui dit : "celui qui détruit" et réponds lui : "ça va j'ai compris"".
