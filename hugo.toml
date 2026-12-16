@@ -15,8 +15,8 @@ comments = true
     url = "/posts/"
     weight = 1
   [[menu.main]]
-    name = "About"
-    url = "/about/"
+    name = "À propos"
+    url = "/a_propos/"
     weight = 2
   [[menu.main]]
     name = "Tags"
