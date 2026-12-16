@@ -2,7 +2,7 @@
   <h1>{{ .Title }}</h1>
   {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
 
-  {{/* Table of Contents */}}
+  {{/* Table des matières */}}
   {{ $hasToC := true }}
   {{ if isset .Params "toc" }}{{ $hasToC = .Params.toc }}{{ end }}
   {{ $stickyToC := site.Params.stickytoc | default false }}
@@ -50,7 +50,7 @@
      {{ end }}
    </div>
     <details class="toc{{ if gt (len $headers) 60 }} toc-long{{ end }}" open>
-      <summary class="toc-title">Table of contents</summary>
+      <summary class="toc-title">Table des matières</summary>
       <div class="toc-content">
         {{ .TableOfContents }}
       </div>

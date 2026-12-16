@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ .Content }}
-  <h1>Derniers posts :</h1>
+  <h1>Derniers écrits :</h1>
   {{- $posts := where site.RegularPages "Section" "posts" | first 3 -}}
   <ul>
     {{- range $posts }}

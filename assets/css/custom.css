@@ -5,5 +5,11 @@
   --bg-s: 0%;
   --bg-l: 90%;
   text-align: justify;
+  a.footnote-ref {
+    font-size:8px ;
+    position: relative;
+    font-weight: bold;
+  }
+
 }
 
