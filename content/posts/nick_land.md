@@ -26,7 +26,7 @@ Bien à vous.
 [^2]: « K-Punk » ou bien « le réalisme capitaliste » (mais K-Punk le contient) ou encore « Désirs post-capitalistes ».
 [^3]: Le mythe de la virilité – 2017. 
 [^4]: Vous dites par ailleurs que le loisir vient de l’accumulation de capital. Je m’inscris en faux sur cette remarque : le loisir vient de l’appropriation par certains hommes d’autres humains en exploitant leur travail et en sous-traitant le cout de formation de ces humains à l’extérieur du système. La traite des esclaves permet le loisir – vous noterez que les négriers ne prenaient que de jeunes adultes, jamais des très jeunes enfants dont le « cout d’élevage » était trop risqué et peu rentable ! – voir : « contre-histoire du libéralisme ».
-[^5]: Soit dit en passant, c’est déjà une belle prouesse quand on connait votre niveau de philosophie et c’est probablement aussi trop modeste – le XIXème se trouve tout à fait à portée de votre raison et mon ami Sébastien Guffroy doit pouvoir vous fournir les livres qui vont bien. Attention cependant, il est un poil postmarxiste !
+[^5]: Soit dit en passant, c’est déjà une belle prouesse quand on connait votre niveau de philosophie et c’est probablement aussi trop modeste – le XIXème se trouve tout à fait à portée de votre raison et mon ami S. G. doit pouvoir vous fournir les livres qui vont bien. Attention cependant, il est un poil postmarxiste !
 [^6]: « Prodiges et vertiges de l'analogie. De l'abus des belles-lettres dans la pensée » - 1999
 [^7]: C’est un peu le falsificationnisme de Popper, je vous l’accorde.
 [^8]: Voir « La Liberté contre le capitalisme » - 2024
