@@ -1,12 +1,12 @@
 +++
 date = '2026-12-16T14:44:30+01:00'
 draft = false
-title = '''Pensées pour l'hiver.'''
+title = '''Pensées pour l'hiver'''
 +++
 ## Contexte
 *Petit texte écrit lors d'une session d'écriture durant un atelier qui a eu lieu au Bus Magique à Lille fin novembre 2026.*
 
-## Pensées pour l'hiver.
+## Pensées pour l'hiver
 
 "Profite des bateaux qui passent, questionne le stable et le fixe, bouge avec les vagues qui te soulèvent et range les verres avant qu'ils ne tombent de l'étagère."
 
