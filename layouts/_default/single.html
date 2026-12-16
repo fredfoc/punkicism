@@ -37,6 +37,18 @@
       }
     </style>
     {{ end }}
+    <div class="time">
+     {{ $showReadingTime := .Params.showreadingtime | default site.Params.showreadingtime | default true }}
+     {{ if and $showReadingTime .ReadingTime }}
+       <span class="reading-time">{{ .ReadingTime }} min de concentration.</span>
+     {{ end }}
+     {{ $showLastMod := .Params.showlastmod | default site.Params.showlastmod | default false }}
+     {{ if and $showLastMod .Lastmod }}
+       {{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+         <span class="lastmod"> · Last updated: {{ .Lastmod.Format "2006-01-02" }}</span>
+       {{ end }}
+     {{ end }}
+   </div>
     <details class="toc{{ if gt (len $headers) 60 }} toc-long{{ end }}" open>
       <summary class="toc-title">Table of contents</summary>
       <div class="toc-content">
@@ -48,20 +60,7 @@
   <article class="single-content">
    <!-- Content -->
    {{ .Content }}
-   <div class="time">
-     {{ partial "date.html" .Date }}
-     {{ $showReadingTime := .Params.showreadingtime | default site.Params.showreadingtime | default true }}
-     {{ if and $showReadingTime .ReadingTime }}
-       <span class="reading-time"> · {{ .ReadingTime }} min read</span>
-     {{ end }}
-     {{ $showLastMod := .Params.showlastmod | default site.Params.showlastmod | default false }}
-     {{ if and $showLastMod .Lastmod }}
-       {{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
-         <span class="lastmod"> · Last updated: {{ .Lastmod.Format "2006-01-02" }}</span>
-       {{ end }}
-     {{ end }}
-   </div>
-
+   {{ partial "date.html" .Date }}
   <!-- Comments block -->
   {{ if and .Content (default true (default .Site.Params.comments
     .Params.comments))
