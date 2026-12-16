@@ -10,6 +10,9 @@
     position: relative;
     font-weight: bold;
   }
+  p.small-maj {
+    font-size:10px ;
+  }
 
 }
 

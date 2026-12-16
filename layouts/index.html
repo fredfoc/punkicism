@@ -1,7 +1,7 @@
 {{ define "main" }}
   {{ .Content }}
   <h1>Derniers écrits :</h1>
-  {{- $posts := where site.RegularPages "Section" "posts" | first 3 -}}
+  {{- $posts := where site.RegularPages "Section" "posts" | first 5 -}}
   <ul>
     {{- range $posts }}
       <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
@@ -10,4 +10,8 @@
   <div class="terminal-nav">
     {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
   </div>
+  {{ $pages := where site.RegularPages "Draft" false }}
+    {{ with index ($pages.ByLastmod.Reverse) 0 }}
+      <p class="small-maj">Dernière mise à jour : {{ .Lastmod | time.Format "02/01/2006" }}</p>
+  {{ end }}
 {{ end }}
