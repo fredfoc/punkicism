@@ -1,7 +1,7 @@
 +++
 date = '2026-12-17T10:56:57+01:00'
 draft = false
-title = 'Kant et le droit réel'
+title = 'La nature est-elle bien faite ?'
 tags = ['Capitalisme', 'Kant', 'Nick Land', 'Mark Fisher', 'Université', 'Enseignement']
 +++
 ## Contexte
