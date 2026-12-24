@@ -7,7 +7,7 @@
   </div>
   {{ .Content }}
   <h1>Derniers écrits :</h1>
-  {{- $posts := where site.RegularPages "Section" "posts" | first 5 -}}
+  {{- $posts := where site.RegularPages "Section" "posts" | first 10 -}}
   <ul>
     {{- range $posts }}
       <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
