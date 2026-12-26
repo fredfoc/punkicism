@@ -6,7 +6,7 @@
     {{ end }}
   </div>
   {{ .Content }}
-  <h1>Derniers écrits :</h1>
+  <h1>Dernières "réflexions" :</h1>
   {{- $posts := where site.RegularPages "Section" "posts" | first 10 -}}
   <ul>
     {{- range $posts }}

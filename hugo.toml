@@ -11,21 +11,13 @@ comments = true
 
 [menu]
   [[menu.main]]
-    name = "Écrits"
-    url = "/posts/"
+    name = "Archives"
+    url = "/archive/"
     weight = 1
   [[menu.main]]
     name = "À propos"
     url = "/a_propos/"
     weight = 2
-  [[menu.main]]
-    name = "Tags"
-    url = "/tags/"
-    weight = 3
-  [[menu.main]]
-    name = "Archives"
-    url = "/archive/"
-    weight = 4
     
 [frontmatter]
   date = ['date', 'publishDate', 'lastmod']
