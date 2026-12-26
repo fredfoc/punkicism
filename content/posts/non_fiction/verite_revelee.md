@@ -1,13 +1,13 @@
 +++
 date = '2026-12-26T10:56:57+01:00'
 draft = false
-title = 'La véritée révélée.'
+title = 'La véritée révélée'
 tags = ['Francis Bacon', 'Peinture', 'Art', 'Vinciane Despret', 'Université', 'Enseignement']
 +++
 ## Contexte
 *Ceci est un texte écrit suite à un exercice donné durant un cours portant sur la philosophie de Deleuze et notamment son analyse de Francis Bacon. Nous devions lire et commenter une intervieww de Francis Bacon*
 
-## # La Vérité révélée
+## La Vérité révélée
 
 De l’entretien entre F. Bacon et D. Sylvester, il me semble qu’on peut voir une tentative de rationalisation d’un processus créatif dont le but ultime semble être de "pulvériser[^1]" la possibilité d’une causalité tant au-dedans qu’en dehors de l’œuvre afin de (re)trouver une sensation la plus pure possible. J’entends ici causalité comme le concept découlant du temps mais aussi celui qui permet de trouver une cause à, de raconter une succession, de relier un fait à un autre, ce qui nous permet enfin de penser à la permanence de la substance. Je tenterais de montrer que Bacon utilise l’accident pour détruire, au propre comme au figuré, la substance de l’œuvre, remettant en perspective la permanence de la création, impliquant ainsi une impossibilité d’établir une causalité dans le processus, ce qui induit alors une impossibilité de rationalisation narrative qui mène de facto à une sensation pure, au plus proche du "système nerveux", à la Vérité révélée.
 
